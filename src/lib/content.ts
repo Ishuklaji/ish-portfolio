@@ -172,6 +172,16 @@ export const projects = [
     live: "https://prepty.vercel.app",
     image: "/projects/prepty.png",
   },
+  {
+    name: "La Charla",
+    tagline: "Real-time chat application",
+    description:
+      "A real-time chat app with one-to-one messaging, custom friend groups, live notifications, and user search — built on a Socket.io-powered backend.",
+    tech: ["React", "Chakra UI", "Node.js", "Express.js", "MongoDB", "Socket.io", "JWT Auth"],
+    github: "https://github.com/Ishuklaji/MyChat",
+    live: "https://lacharla.vercel.app",
+    image: "/projects/mychat.png",
+  },
 ] as const;
 
 export const nav = [
