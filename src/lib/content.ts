@@ -182,6 +182,16 @@ export const projects = [
     live: "https://lacharla.vercel.app",
     image: "/projects/mychat.png",
   },
+  {
+    name: "RateDrop",
+    tagline: "Price-drop alert platform",
+    description:
+      "Paste any product URL and RateDrop tracks its price, re-checks it daily on a schedule, and emails you the moment it drops — with a full price-history chart per product.",
+    tech: ["Next.js", "Supabase", "Firecrawl", "Resend", "Tailwind CSS", "shadcn/ui", "Vercel Cron"],
+    github: "https://github.com/Ishuklaji/ratedrop",
+    live: "https://getratedrop.vercel.app",
+    image: "/projects/ratedrop-cropped.webp",
+  },
 ] as const;
 
 export const nav = [
