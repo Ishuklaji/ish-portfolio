@@ -12,7 +12,7 @@ export const personal = {
   resumeUrl: "/resume.pdf",
   avatarUrl: "/avatar.png",
   summary:
-    "Full Stack Developer with 2+ years of experience turning ideas into production-ready web applications. Skilled across the modern JavaScript ecosystem — React.js, Next.js, Node.js, TypeScript, and MongoDB — with hands-on experience designing RESTful APIs, real-time features, and AI-powered products from concept to deployment. Proven track record of delivering measurable results in fintech and enterprise SaaS environments, working effectively both in Agile teams and independently. A fast learner who takes ownership, communicates clearly, and enjoys solving real problems with clean, scalable code. Based in Berlin — eligible to work immediately, no sponsorship required.",
+    "Full Stack Developer with 3+ years of experience turning ideas into production-ready web applications. Skilled across the modern JavaScript ecosystem — React.js, Next.js, Node.js, TypeScript, and MongoDB — with hands-on experience designing RESTful APIs, real-time features, and AI-powered products from concept to deployment. Proven track record of delivering measurable results in fintech and enterprise SaaS environments, working effectively both in Agile teams and independently. A fast learner who takes ownership, communicates clearly, and enjoys solving real problems with clean, scalable code. Based in Berlin — eligible to work immediately, no sponsorship required.",
   aboutBio:
     "I trained as an electronics engineer before moving fully into software, building my foundation through an intensive full-stack bootcamp and then growing through freelance projects and contract roles. At VFPL Capital I built an enterprise SaaS platform and a fintech product from scratch, and since late 2024 I've worked independently, shipping three production applications end to end — from schema and API design through to deployment, including AI-powered features and real-time systems. I recently completed my Master's in International Management in Berlin, which shapes how I build: not just writing code, but understanding the business and the users behind it. I'm based in Berlin and eligible to work in Germany immediately. Outside of work you'll usually find me reading, travelling, at the gym, or tinkering with side projects.",
 };
@@ -20,12 +20,23 @@ export const personal = {
 export const experience = [
   {
     role: "Full Stack Developer",
+    company: "Independent Developer (Self-Employed)",
+    period: "Nov 2024 - Present",
+    points: [
+      "Shipped three production applications end to end, from schema and API design through to deployment.",
+      "Engineered full stacks in Next.js, React, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB, Socket.io and Prisma ORM.",
+      "Integrated Vercel AI SDK, Clerk Auth, Supabase, Stream SDK and Arcjet; shipped to production on Vercel with GitHub CI/CD.",
+    ],
+  },
+  {
+    role: "Full Stack Developer",
     company: "VFPL Capital Pvt. Ltd.",
     period: "Sept 2023 - Oct 2024",
     points: [
-      "Designed and shipped CorpVue (enterprise SaaS) and Finconic (fintech platform) across 5+ modules from scratch using MERN stack and Next.js in a RESTful microservices architecture, contributing to ~40% business revenue growth.",
-      "Engineered 15+ RESTful API endpoints with JWT authentication, RBAC, and MongoDB aggregation pipelines; improved frontend performance by ~30% through code-splitting, lazy loading, and Vite bundling.",
-      "Led code reviews, communicated technical decisions to stakeholders, and collaborated with product managers and designers across 12+ Agile/Scrum sprints — consistently shipping features on time and reducing the bug backlog.",
+      "Built CorpVue (enterprise SaaS) and Finconic (fintech) from scratch — 5+ modules covering multi-role dashboards, document management, loan and investment workflows — using Next.js, Node.js and MongoDB.",
+      "Engineered 15+ RESTful API endpoints with JWT authentication, RBAC and MongoDB aggregation pipelines; deployed and maintained services on AWS (EC2, S3).",
+      "Improved frontend load performance across 5+ modules through route-level code-splitting, lazy loading of heavy components and migrating the build to Vite.",
+      "Reviewed pull requests on owned modules and worked with product and design across 12+ Agile/Scrum sprints.",
     ],
   },
   {
@@ -33,7 +44,7 @@ export const experience = [
     company: "Self-Employed",
     period: "July - Aug 2023",
     points: [
-      "Independently scoped, built, and launched 3 full-stack web applications using Next.js, Node.js, MongoDB, and RESTful APIs — receiving positive client feedback on quality; improved average page load time by ~40% through performance optimisation.",
+      "Delivered 3 client applications end to end in Next.js, Node.js, MongoDB and RESTful APIs — requirements through to deployment.",
     ],
   },
   {
@@ -41,7 +52,7 @@ export const experience = [
     company: "FinvestFX (Contract)",
     period: "April - June 2023",
     points: [
-      "Created 10+ reusable React.js components and Node.js RESTful API endpoints; automated CI/CD via GitHub Actions, reducing deployment time by ~25% and improving team release efficiency.",
+      "Created 10+ reusable React.js components and 8 Node.js REST endpoints; automated build and release with GitHub Actions, replacing the manual deployment process.",
     ],
   },
   {
@@ -49,7 +60,7 @@ export const experience = [
     company: "Political Data Inc. (Contract)",
     period: "Feb - April 2023",
     points: [
-      "Maintained and enhanced 6 React.js and Node.js application modules; resolved 30+ production bugs and improved application stability by ~20% through collaborative problem-solving within an Agile/Scrum team.",
+      "Maintained 6 React.js and Node.js modules and resolved 30+ production bugs across the application.",
     ],
   },
   {
@@ -57,7 +68,7 @@ export const experience = [
     company: "Masai School",
     period: "Mar - Dec 2022",
     points: [
-      "Completed 900+ hours of structured training in React.js, Node.js, MongoDB, PostgreSQL, and RESTful APIs; constructed and deployed 12+ applications through collaborative team-based projects.",
+      "900+ hours of training in React.js, Node.js, MongoDB, PostgreSQL and RESTful APIs; built and deployed 12+ applications.",
     ],
   },
   {
@@ -102,7 +113,7 @@ export const skills = {
     },
     {
       title: "UI & Styling",
-      items: ["Tailwind CSS", "Material UI", "Bootstrap", "shadcn/ui", "Framer Motion"],
+      items: ["Tailwind CSS", "Material UI", "Chakra UI", "Bootstrap", "shadcn/ui", "Framer Motion"],
     },
     {
       title: "Backend",
